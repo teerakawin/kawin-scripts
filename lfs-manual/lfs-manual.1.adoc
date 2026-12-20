@@ -1,0 +1,17 @@
+= lfs-manual(1)
+teerakawin
+v1.0
+:doctype: manpage
+:manmanual: General Commands Manual
+:mansource: lfs-manual v1.0
+
+== NAME
+lfs-manual - opens links for lfs manual
+
+== DESCRIPTION
+*lfs-manual* Opens lfs manual links for LFS, BLFS, SLFS etc..
+
+== Dependencies
+*xdg-open(xdg-utils)* needed for opening links. 
+
+A Broswer that can open a link
